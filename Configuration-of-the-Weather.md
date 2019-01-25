@@ -1,13 +1,7 @@
 ## Configuration of the Weather
-Go to the web page: https://www.yahoo.com/news/weather/, click in **Change Location** and choice your location.
+### Get the API KEY
+Register free in website [https://home.openweathermap.org/users/sign_up](https://home.openweathermap.org/users/sign_up) and copy the api key in control panel:
+![newkey](https://user-images.githubusercontent.com/9018264/51754212-e200ba00-20a2-11e9-976f-6a822fb8d40d.png)
+Paste the api key on file ./conky/SimplecOne/weather.py in the variable API_KEY. Change the variables CITY and COUNTRY according to your location:
 
-![info01](https://user-images.githubusercontent.com/9018264/46377152-36080e80-c66e-11e8-8133-5d19dde6237e.png)
-
-
-In next page, copy the ID of the location which is in the url of the page:
-
-![info02](https://user-images.githubusercontent.com/9018264/46377153-37393b80-c66e-11e8-9618-60eecdb9232c.png)
-
-Open the file **~/.conky/SimplecOne/conkyrc1**, go to the line 48 and search by woeid and replace the numbers between %3D and %20 by your ID previously copied.
-
-![info03](https://user-images.githubusercontent.com/9018264/46377163-3bfdef80-c66e-11e8-8d8f-fcad534b74e3.png)
+![apikey](https://user-images.githubusercontent.com/9018264/51754424-70753b80-20a3-11e9-8bc3-6ad29c68db49.png)
